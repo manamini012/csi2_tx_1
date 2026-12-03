@@ -1,0 +1,23 @@
+site_name: MIPI CSI-2 Transmitter
+site_description: RTL design and verification of a four-lane CSI-2 transmitter
+dev_addr: 127.0.0.1:8000
+theme:
+  name: material
+  features:
+    - toc.integrate
+  language: en
+  font: false
+  palette:
+    primary: indigo
+    accent: blue
+plugins:
+  - search
+extra_css:
+  - stylesheets/sidebar.css
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - Interfaces & Configuration: interfaces.md
+  - Clocking & Reset: clocking.md
+  - Verification: verification.md
+  - Synthesis & Timing: synthesis.md
